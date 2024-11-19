@@ -1,3 +1,6 @@
+# Current Functionality
+_These are all the actions you can execute on this app_
+
 ## Users
 * Users can sign up for the website via Spotify authentication
 * Users can log in to the app to access full functionality
