@@ -6,6 +6,9 @@ You can find information about the Hall of Fame features, schema, and wireframes
 * [Database Schema](https://github.com/sarahshihmi/spotifyhalloffame/wiki/Database-Schema): for a in-depth look of how data is connected
 * [User Stories](https://github.com/sarahshihmi/spotifyhalloffame/wiki/User-Stories): for understanding why we have these features
 
+
+***
+
 _If you're reading this, let's connect! I'd love to provide more insight on this project._
 
 * Linkedin:[LinkedIn](https://www.linkedin.com/in/sarahashih/)
