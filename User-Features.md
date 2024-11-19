@@ -18,10 +18,10 @@
 * Users can edit entries in the Top Ten List
 * Users can delete Top Ten List entries
 
-========
-Future Functionality
+
+# Future Functionality
 _These are features I have planned for the future_
-========
+
 
 ## Hall of Fame Entry Details
 * Users can get the details of the Hall of Fame Entry
