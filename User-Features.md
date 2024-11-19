@@ -36,3 +36,11 @@ _These are features I have planned for the future_
 * Users can post a Diary Entry
 * Users can edit a Diary Entry
 * Users can delete a Diary Entry
+
+## Playlist Creation
+* Users can get the Hall of Fame into a Spotify Playlist
+* Users can export the Hall of Fame into a Spotify Playlist
+
+## Bite-sized Share
+* Users can get a Spotify-wrapped-esque user story that is screenshottable and sharable on social platforms
+* Users can export a Spotify-wrapped-esque user story that is screenshottable and sharable on social platforms
