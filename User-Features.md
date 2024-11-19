@@ -18,3 +18,18 @@
 * Users can edit entries in the Top Ten List
 * Users can delete Top Ten List entries
 
+========
+Future Functionality
+_These are features I have planned for the future_
+========
+
+## Hall of Fame Entry Details
+* Users can get the details of the Hall of Fame Entry
+* Users can edit the details of the Hall of Fame Entry
+* Users can delete the Hall of Fame Entry
+
+## Song Diary
+* Users can get the list of Diary Entries
+* Users can post a Diary Entry
+* Users can edit a Diary Entry
+* Users can delete a Diary Entry
